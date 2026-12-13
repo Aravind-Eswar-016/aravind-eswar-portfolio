@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#f3f4ed">
+		<meta name="description" content="Aravind Eswar K S is an Electronics and Communication Engineering student exploring embedded systems and IoT.">
+		<title>Aravind Eswar K S | Embedded Systems &amp; IoT</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="styles.css">
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<a class="wordmark" href="#home" aria-label="Aravind Eswar K S, home">Aravind Eswar K S<span>.</span></a>
+			<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+				<span></span><span></span>
+			</button>
+			<nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+				<a href="#about">About</a>
+				<a href="#projects">Projects</a>
+				<a href="#skills">Skills</a>
+				<a href="#experience">Experience</a>
+				<a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+			</nav>
+		</header>
+
+		<main id="main">
+			<section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+				<div class="hero-copy">
+					<p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Electronics · Embedded systems · IoT</p>
+					<h1 id="hero-title">Aravind<br>Eswar <span>K S</span></h1>
+					<p class="hero-intro">I build thoughtful electronics that connect the physical world to useful decisions.</p>
+					<p class="hero-subline">Second-year B.E. Electronics &amp; Communication Engineering student at Rajalakshmi Engineering College.</p>
+					<div class="hero-actions">
+						<a class="button button-primary" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+						<a class="text-link" href="#projects">Explore selected work <span aria-hidden="true">↓</span></a>
+					</div>
+					<div class="hero-index"><span>01 / 06</span><span>Currently exploring connected devices</span></div>
+				</div>
+
+				<div class="hero-art" role="img" aria-label="Illustrated sensor node diagram showing a microcontroller connected to gas, climate, and display modules">
+					<div class="art-topline"><span>FIELD NOTES / 2026</span><span>001 — 002</span></div>
+					<div class="circuit-grid" aria-hidden="true">
+						<span class="circuit-line line-one"></span>
+						<span class="circuit-line line-two"></span>
+						<span class="circuit-line line-three"></span>
+						<span class="circuit-line line-four"></span>
+						<span class="circuit-node node-one"></span>
+						<span class="circuit-node node-two"></span>
+						<span class="circuit-node node-three"></span>
+						<div class="sensor sensor-gas"><span class="sensor-icon">G</span><span>GAS / SMOKE</span><b>MQ</b></div>
+						<div class="sensor sensor-climate"><span class="sensor-icon">°</span><span>CLIMATE</span><b>DHT</b></div>
+						<div class="sensor sensor-display"><span class="sensor-icon">▤</span><span>DISPLAY</span><b>TFT</b></div>
+						<div class="chip"><span>ESP</span><strong>32</strong><small>CONTROL NODE</small><i></i></div>
+						<div class="art-caption">Sense <span>→</span> decide <span>→</span> alert</div>
+					</div>
+					<div class="art-bottomline"><span>INPUT / SIGNAL / RESPONSE</span><span class="art-live"><i></i> SYSTEMS IN PROGRESS</span></div>
+				</div>
+			</section>
+
+			<section class="intro-band" aria-label="Portfolio focus">
+				<div class="section-wrap intro-band-inner">
+					<span class="eyebrow">A practical curiosity</span>
+					<p>From sensor readings to real-world response, I’m interested in making small systems <em>reliable, useful, and clear.</em></p>
+					<span class="band-mark" aria-hidden="true">↘</span>
+				</div>
+			</section>
+
+			<section class="content-section section-wrap" id="about" aria-labelledby="about-title">
+				<div class="section-heading">
+					<p class="eyebrow">01 — About</p>
+					<h2 id="about-title">Curiosity, wired<br>to the real world.</h2>
+				</div>
+				<div class="about-content">
+					<p class="about-lead">I’m an ECE student drawn to the point where firmware meets the physical world.</p>
+					<p>My work so far has centered on ESP32-based systems: reading sensor data, making it understandable, and designing what should happen next. I enjoy learning through hands-on builds, especially when reliability and clear feedback matter.</p>
+					<p>Currently, I’m developing an agricultural monitoring node and strengthening my foundations across embedded programming, circuit design, and connected services.</p>
+					<a class="text-link" href="#experience">A little more about my path <span aria-hidden="true">↓</span></a>
+				</div>
+			</section>
+
+			<section class="projects-section" id="projects" aria-labelledby="projects-title">
+				<div class="section-wrap">
+					<div class="section-heading projects-heading">
+						<div><p class="eyebrow">02 — Selected projects</p><h2 id="projects-title">Built to sense<br>what matters.</h2></div>
+						<p class="section-aside">Two connected-device explorations, from a fast hackathon build to a system still taking shape.</p>
+					</div>
+
+					<article class="project project-fire" aria-labelledby="fire-title">
+						<div class="project-visual fire-visual" aria-hidden="true">
+							<div class="visual-label">01 / SAFETY SYSTEM</div>
+							<div class="fire-screen"><span class="screen-kicker">FIRE PREDICT</span><strong>SAFE<span>?</span></strong><div class="screen-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>LIVE SENSOR STATUS</small></div>
+							<div class="visual-sensor sensor-a">MQ <span>GAS</span></div>
+							<div class="visual-sensor sensor-b">°C <span>TEMP</span></div>
+							<div class="visual-sensor sensor-c">PM <span>DUST</span></div>
+							<span class="visual-orbit orbit-a"></span><span class="visual-orbit orbit-b"></span>
+							<span class="visual-foot">ESP32 / FIREBASE / ALERTS</span>
+						</div>
+						<div class="project-body">
+							<div class="project-title-row"><div><p class="eyebrow">INSTRU-HACK 2026 · MARCH 2026</p><h3 id="fire-title">Fire Predict</h3></div><span class="project-number">01</span></div>
+							<p class="project-summary">An ESP32-based fire and gas-leak risk detection system for homes and small shops.</p>
+							<dl class="project-details">
+								<div><dt>Problem</dt><dd>LPG leaks and early fire-risk signals can go unnoticed in homes and small shops.</dd></div>
+								<div><dt>My contribution</dt><dd>Built the sensor-and-alert concept in a 6-hour hackathon, integrating gas/smoke, temperature/humidity, dust, GPS, and a TFT display. The system sends readings to Firebase and raises alerts, including voice calls in English and Tamil.</dd></div>
+								<div><dt>Technologies</dt><dd>ESP32 · MQ gas/smoke · DHT · Dust sensor · GPS · TFT · Firebase</dd></div>
+								<div><dt>Outcome</dt><dd><strong>2nd place</strong> among 10 teams at INSTRU-HACK 2026.</dd></div>
+							</dl>
+							<a class="project-link" href="https://github.com/aravind-eswar-016" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+						</div>
+					</article>
+
+					<article class="project project-agri" aria-labelledby="agri-title">
+						<div class="project-visual agri-visual" aria-hidden="true">
+							<div class="visual-label">02 / FIELD NODE</div>
+							<div class="soil-layers"><i></i><i></i><i></i></div>
+							<div class="plant plant-one"><i></i><b></b></div><div class="plant plant-two"><i></i><b></b></div>
+							<div class="agri-board"><span>AGRI</span><strong>NODE</strong><small>ESP32</small><i></i></div>
+							<div class="battery-pack"><span>AA</span><span>AA</span><b>BOOST</b></div>
+							<span class="agri-wire wire-a"></span><span class="agri-wire wire-b"></span>
+							<span class="visual-foot">SOIL / WEATHER / POWER</span>
+						</div>
+						<div class="project-body">
+							<div class="project-title-row"><div><p class="eyebrow">24-HOUR HACKATHON CONCEPT</p><h3 id="agri-title">AgriNode <span class="status-pill"><i></i> In development</span></h3></div><span class="project-number">02</span></div>
+							<p class="project-summary">An ESP32 agricultural sensor node for soil and weather monitoring, currently in development.</p>
+							<dl class="project-details">
+								<div><dt>Problem</dt><dd>Growers need accessible local readings to better understand soil and weather conditions.</dd></div>
+								<div><dt>My contribution</dt><dd>Designing a low-power sensor node concept for a 24-hour hackathon, with an AA-cell supply and boost converter to help prevent ESP32 resets.</dd></div>
+								<div><dt>Technologies</dt><dd>ESP32 · Agricultural sensing · AA cells · Boost converter</dd></div>
+								<div><dt>Outcome</dt><dd>In development. Power architecture is being designed around battery-powered operation.</dd></div>
+							</dl>
+							<a class="project-link" href="https://github.com/aravind-eswar-016" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+						</div>
+					</article>
+					<p class="project-link-note">Project-specific repository links were not provided; these links open my GitHub profile.</p>
+				</div>
+			</section>
+
+			<section class="content-section skills-section section-wrap" id="skills" aria-labelledby="skills-title">
+				<div class="section-heading">
+					<p class="eyebrow">03 — Skills</p>
+					<h2 id="skills-title">Tools for<br>the whole loop.</h2>
+				</div>
+				<div class="skill-groups">
+					<div class="skill-group"><span class="skill-index">A</span><div><h3>Programming</h3><p>C/C++ <span>·</span> Python</p></div></div>
+					<div class="skill-group"><span class="skill-index">B</span><div><h3>Microcontrollers</h3><p>ESP32 <span>·</span> ESP32-S3 <span>·</span> Arduino Uno</p></div></div>
+					<div class="skill-group"><span class="skill-index">C</span><div><h3>Circuit design</h3><p>LTspice <span>·</span> KiCad</p></div></div>
+					<div class="skill-group"><span class="skill-index">D</span><div><h3>Connected systems</h3><p>Firebase <span>·</span> Supabase <span>·</span> MQTT <span>·</span> REST APIs</p></div></div>
+					<div class="skill-group"><span class="skill-index">E</span><div><h3>Build &amp; data tools</h3><p>GitHub <span>·</span> Arduino IDE <span>·</span> VS Code <span>·</span> Kaggle</p></div></div>
+					<div class="skill-group"><span class="skill-index">F</span><div><h3>AI tools</h3><p>Ollama <span>·</span> Claude API <span>·</span> NotebookLM</p></div></div>
+				</div>
+			</section>
+
+			<section class="experience-section" id="experience" aria-labelledby="experience-title">
+				<div class="section-wrap">
+					<div class="section-heading">
+						<p class="eyebrow">04 — Experience</p>
+						<h2 id="experience-title">Learning by<br>making.</h2>
+					</div>
+					<div class="timeline">
+						<article class="timeline-entry">
+							<span class="timeline-marker" aria-hidden="true"></span>
+							<div class="timeline-date">CURRENT</div>
+							<div class="timeline-copy"><h3>B.E. Electronics &amp; Communication Engineering</h3><p class="timeline-place">Rajalakshmi Engineering College</p><p>Second-year student exploring embedded systems, electronics, and IoT through hands-on project work.</p></div>
+						</article>
+						<article class="timeline-entry">
+							<span class="timeline-marker" aria-hidden="true"></span>
+							<div class="timeline-date">MARCH 2026</div>
+							<div class="timeline-copy"><h3>INSTRU-HACK 2026</h3><p class="timeline-place">Fire Predict · 6-hour hackathon</p><p>Earned 2nd place among 10 teams with an ESP32-based fire and gas-leak risk detection system.</p></div>
+						</article>
+						<article class="timeline-entry timeline-certifications">
+							<span class="timeline-marker" aria-hidden="true"></span>
+							<div class="timeline-date">CERTIFICATIONS</div>
+							<div class="timeline-copy"><h3>Certifications</h3><p class="timeline-place">No certification details supplied yet.</p></div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="build-notes content-section section-wrap" id="build-notes" aria-labelledby="notes-title">
+				<div class="section-heading">
+					<p class="eyebrow">05 — Build notes</p>
+					<h2 id="notes-title">A few useful<br>footnotes.</h2>
+				</div>
+				<div class="notes-list">
+					<p><span>01</span> The contact form validates in your browser and displays a success confirmation; it does not send or store messages.</p>
+					<p><span>02</span> The résumé link downloads the supplied PDF.</p>
+					<p><span>03</span> Project-specific repository URLs and certification details were not supplied, so none have been invented.</p>
+				</div>
+			</section>
+
+			<section class="contact-section" id="contact" aria-labelledby="contact-title">
+				<div class="section-wrap contact-wrap">
+					<div class="contact-copy">
+						<p class="eyebrow">06 — Contact</p>
+						<h2 id="contact-title">Have a good<br>problem to solve?</h2>
+						<p class="contact-intro">I’m open to conversations with recruiters, collaborators, and fellow builders.</p>
+						<a class="email-link" href="mailto:aravindeswar.016002@gmail.com">aravindeswar.016002@gmail.com <span aria-hidden="true">↗</span></a>
+						<div class="social-links">
+							<a href="https://github.com/aravind-eswar-016" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+							<a href="https://linkedin.com/in/aravind-eswar" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+							<a class="resume-link" href="assests/Aravind_Eswar_Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+						</div>
+					</div>
+					<form class="contact-form" id="contact-form">
+						<p class="form-heading">Send a note</p>
+						<label for="name">Your name</label>
+						<input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+						<label for="email">Your email</label>
+						<input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+						<label for="message">What’s on your mind?</label>
+						<textarea id="message" name="message" rows="4" maxlength="2000" required></textarea>
+						<p class="form-note" id="form-note">Browser-side demo only; your message won’t be transmitted.</p>
+						<button class="button button-light" type="submit">Show submission confirmation <span aria-hidden="true">↗</span></button>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer section-wrap">
+			<a class="wordmark" href="#home">Aravind Eswar K S<span>.</span></a>
+			<p>Aravind Eswar K S <span>·</span> Built with care and plain HTML, CSS &amp; JavaScript.</p>
+			<a class="back-top" href="#home">Back to top ↑</a>
+		</footer>
+	</body>
+</html>
